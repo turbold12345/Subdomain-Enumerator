@@ -1,0 +1,8 @@
+import socket
+
+
+def resolve_subdomain(subdomain):
+    try:
+        return socket.gethostbyname(subdomain)
+    except:
+        return None

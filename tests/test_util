@@ -1,0 +1,9 @@
+from enumerator.utils import validate_domain
+
+
+def test_valid_domain():
+    assert validate_domain("example.com")
+
+
+def test_invalid_domain():
+    assert not validate_domain("invalid@@domain")
